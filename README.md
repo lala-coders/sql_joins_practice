@@ -1,2 +1,10 @@
 # sql_joins_practice
-SQL practice project covering SELF JOIN, CROSS JOIN, INNER JOIN, and filtering queries using WHERE, IN, BETWEEN with customers, products, and employees tables in PostgreSQL.
+This project contains SQL practice examples including:
+
+- SELF JOIN (Employee-Manager relationship)
+- CROSS JOIN (Colors and Sizes example)
+- INNER JOIN (Customers, Products, Orders)
+- Filtering queries using WHERE, IN, BETWEEN
+- Basic relational database design practice
+
+It is designed for learning SQL joins and relational concepts in PostgreSQL.
